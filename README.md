@@ -1,8 +1,41 @@
 # 表情工坊 · Sticker Studio
 
-把一个角色，做成一整套动态表情。
+把角色或真人、宝宝、猫狗照片，做成动态表情。
 
 表情工坊是一个用于 Codex 的 skill。从角色设定和动作配字开始，使用 Codex 内置生图生成九帧分镜，再完成透明 GIF 合成、对齐与素材打包。
+
+## V2 照片大头个人模式
+
+**当前已固定两条管线：[barrage_v1 与 roar_v1](references/frozen-pipelines.md)**。当前实现、prompt和模板有版本校验值；运行 `python scripts/verify_frozen_pipelines.py` 检查基线，后续改版另建v2。两条均支持单套1～12张，仍允许按任务设置主体、表情、文字和模板。
+
+新增 **[roar_v1 咆哮风](references/roar-v1.md)**：真实大头＋超大倾斜粗黑字，支持冲击、错落、疑问拼排和上下组合四种构图；文字可独立弹跳、缩放、轻震。单套1～12张，表情／文字可自定义，先制作4张不同构图检查效果。使用 `scripts/roar_v1.py prepare/build`；“咆啸风”为同一类型别称。
+
+咆哮风另有 **[12参考＋4扩展构图模板](references/roar-templates.md)**，可按名称选择逐字布局与头像位置；使用`template`和`caption_parts`，不再只能套用四种通用版式。完整12参考模板任务见`assets/examples/roar_v1_12.json`。
+
+已新增固定管线 **[barrage_v1：照片大头滚动弹幕](references/barrage-v1.md)**：五行重复粗黑文字连续向左滚动，头像前置并轻微运动，240×240、24帧、1.92秒透明循环。使用 `scripts/barrage_v1.py prepare/build`，无需每次重写参数；内置生图负责情绪头像，本地脚本负责独立排字与动画。可直接说“使用 $sticker-studio 的 barrage_v1，参考上传照片做四张弹幕动图”。
+
+`barrage_v1`单套支持 **1～12张**，可自定义每张文字和具体表情描述，并有12种情绪预设。[完整12张任务模板](assets/examples/barrage_v1_12.json)可复制到项目修改；12张可走3行×4列情绪网格或独立头像素材，原有16张卡通专辑不受此数量上限影响。
+
+新增保留真实照片质感的弹幕／咆哮模式，支持单张或任意数量。接受宝宝、成人、猫、狗的1～3张原图；照片默认走保真大头，明确要求卡通时保留原卡通专辑流程。
+
+新增 `scripts/photo_head.py`：支持已有透明头部或显式灰度头部蒙版提取、头部中心／人工二维锚点对齐、中文独立分层排版、循环动效、透明GIF、PNG、可选动态WebP、深浅底HTML预览与ZIP。脚本不自动检测／分割照片中的头部；不透明原图先用内置图像编辑提取或提供经检查的蒙版，不按白色像素删背景。字体必须明确来源和许可。
+
+```text
+使用 $sticker-studio，参考我上传的猫咪照片，保留照片质感并提取完整头部。
+先做哈哈哈哈、？？？？、气气气气、哭哭哭哭四张弹幕风样品，
+静态构图合格后再做透明动图，确认效果后再扩展套装。
+```
+
+配置与运行命令见 [照片大头指南](references/photo-head.md)，工程设计与范围见 [设计记录](docs/photo-head-design.md)。原有16张微信专辑仍使用 `sticker_pipeline.py`，参数与校验不变。以下历史展示及16张安装／用法示例适用于卡通专辑。
+
+早期完成了合成工程测试和几何测试猫的A/B/C对比；随后用用户提供的成年真人照片完成4张AI情绪头像＋滚动文字动画，并获用户确认固化为barrage_v1。宝宝／猫／狗尚未完成照片效果验收，不由真人样品推断跨主体相似度或AI路线最优。复现早期合成演示：
+
+```text
+python -m unittest discover -s scripts -p "test_*.py" -v
+python scripts/demo_photo_head.py --out build/photo-head-demo-v1 --font <具备OFL许可的Noto中文字体路径>
+```
+
+结果位于指定目录的`comparison.html`，四张弹幕样品位于`a/preview.html`。输出目录需不存在；原图、中间图与实验结果默认不提交到Git。
 
 ## 生成效果
 

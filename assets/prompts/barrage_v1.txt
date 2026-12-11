@@ -1,0 +1,8 @@
+Edit the supplied original photo(s) into photographic emotion head cutouts of the SAME {{subject}}. The original photo is the identity reference, not an expression constraint. Preserve recognizable head shape, natural age, eye spacing, nose/muzzle, mouth, skin/fur color, ears, hairline/fur and asymmetric markings. Never replace the subject with a generic similar face, beautify, de-age, change species or turn it into cartoon, illustration, plastic, doll or 3D. For cats and dogs preserve whiskers, fur markings, muzzle proportions and complete ears; use species-appropriate expressions, never human facial anatomy or human teeth on pets.
+Additional observed identity constraints: {{identity_constraints}}
+
+Layout: {{layout}}
+Emotions in exact row-major order:
+{{expressions}}
+
+One HEAD ONLY in each cell, front or nearly front view, complete hair, fur, ears and chin. Remove all neck, shirt, shoulders and body. Consistent head scale, centered with generous empty margins; no cell overlaps. Genuine transparent alpha, no checkerboard drawn into image, no white matte, sticker border or external shadow. No text, captions, symbols, cell borders, grid lines, watermarks or numbering. Distinct emotions while preserving the subject. This is a MULTI-EMOTION asset sheet, NEVER a temporal animation. Chinese captions will be rendered independently by code.

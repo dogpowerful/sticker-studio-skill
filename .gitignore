@@ -2,4 +2,11 @@ __pycache__/
 *.py[cod]
 .venv/
 build/
+experiments/
+result/
+input/
+private/
+.env
+.env.*
+*.key
 .DS_Store

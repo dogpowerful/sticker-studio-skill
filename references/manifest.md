@@ -1,5 +1,7 @@
 # 输入与输出
 
+本页为原有16张微信专辑配置，保持兼容。照片大头个人模式使用独立 `photo_head.py` 和 [photo-head.md](photo-head.md) 中的配置，支持单张／任意数量，无需封面横幅。
+
 依赖：Python 3.10+、Pillow。运行 `python -m pip install Pillow` 仅在缺依赖且安装获授权时进行。无需 OpenAI SDK、API key 或网络服务。
 
 JSON manifest 的所有源图路径相对 manifest 文件所在目录，也可用绝对路径。脚本拒绝覆盖已有输出目录，修复时用 `album-v2` 等新目录。脚本不负责生成图片。

@@ -1,0 +1,150 @@
+{
+  "id": "roar_v1",
+  "revision": 3,
+  "visual_review": "current template baseline frozen by user; new-job visual review required",
+  "output": {
+    "size": 240,
+    "frames": 24,
+    "duration_ms": 80,
+    "webp": true,
+    "max_kb": 490
+  },
+  "layouts": {
+    "impact": {
+      "head_center": [
+        0.72,
+        0.73
+      ],
+      "head_fraction": 0.43,
+      "blocks": [
+        {
+          "box": [
+            0.065,
+            0.065,
+            0.86,
+            0.72
+          ],
+          "angle": -10,
+          "font_size": 180,
+          "z": 0,
+          "motion": {
+            "name": "pulse",
+            "amplitude": 2
+          }
+        }
+      ]
+    },
+    "split": {
+      "head_center": [
+        0.7,
+        0.34
+      ],
+      "head_fraction": 0.5,
+      "blocks": [
+        {
+          "box": [
+            0.065,
+            0.065,
+            0.43,
+            0.72
+          ],
+          "angle": -10,
+          "font_size": 150,
+          "vertical": true,
+          "z": 0,
+          "motion": {
+            "name": "rotate",
+            "amplitude": 1
+          }
+        },
+        {
+          "box": [
+            0.14,
+            0.64,
+            0.77,
+            0.28
+          ],
+          "angle": 9,
+          "font_size": 135,
+          "z": 20,
+          "motion": {
+            "name": "pulse",
+            "amplitude": 2
+          }
+        }
+      ]
+    },
+    "question": {
+      "head_center": [
+        0.26,
+        0.73
+      ],
+      "head_fraction": 0.38,
+      "blocks": [
+        {
+          "box": [
+            0.08,
+            0.065,
+            0.84,
+            0.53
+          ],
+          "angle": -9,
+          "font_size": 150,
+          "line_breaks": [
+            1
+          ],
+          "z": 0,
+          "motion": {
+            "name": "shake",
+            "amplitude": 1
+          }
+        },
+        {
+          "box": [
+            0.43,
+            0.54,
+            0.48,
+            0.38
+          ],
+          "angle": 8,
+          "font_size": 150,
+          "z": 20,
+          "motion": {
+            "name": "pulse",
+            "amplitude": 2
+          }
+        }
+      ]
+    },
+    "top_bottom": {
+      "head_center": [
+        0.7,
+        0.27
+      ],
+      "head_fraction": 0.43,
+      "blocks": [
+        {
+          "box": [
+            0.075,
+            0.37,
+            0.85,
+            0.55
+          ],
+          "angle": -7,
+          "font_size": 150,
+          "line_breaks": [
+            1
+          ],
+          "z": 0,
+          "motion": {
+            "name": "bounce",
+            "amplitude": 2
+          }
+        }
+      ]
+    }
+  },
+  "composition_templates": "assets/templates/roar_templates.json",
+  "baseline_status": "frozen_by_user",
+  "frozen_on": "2026-12-11"
+}

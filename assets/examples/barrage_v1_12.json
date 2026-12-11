@@ -1,0 +1,23 @@
+{
+  "subject_type": "adult",
+  "reference_photos": ["input/reference.png"],
+  "font": {
+    "path": "fonts/NotoSansSC-Bold.otf",
+    "source": "https://github.com/notofonts/noto-cjk",
+    "license": "SIL Open Font License 1.1"
+  },
+  "items": [
+    {"slug":"01_laugh","caption":"哈哈哈哈","emotion":"laugh","expression":"Joyful laughter, smiling eyes and naturally open mouth"},
+    {"slug":"02_question","caption":"？？？？","emotion":"question","expression":"Puzzled, one eyebrow subtly raised, questioning eyes"},
+    {"slug":"03_angry","caption":"气气气气","emotion":"angry","expression":"Comically annoyed, furrowed brows and closed gently pursed lips"},
+    {"slug":"04_cry","caption":"哭哭哭哭","emotion":"cry","expression":"Sad crying expression, inner brows raised, downturned mouth and small tears"},
+    {"slug":"05_sleepy","caption":"困困困困","emotion":"sleepy","expression":"Sleepy, gently lowered eyelids and a small yawn"},
+    {"slug":"06_hungry","caption":"馋馋馋馋","emotion":"hungry","expression":"Eager anticipation of food, focused eyes and slightly parted mouth"},
+    {"slug":"07_pout","caption":"委屈委屈","emotion":"pout","expression":"Feeling wronged, soft sad brows and a slight pout"},
+    {"slug":"08_kiss","caption":"亲亲亲亲","emotion":"kiss","expression":"Affectionate kiss, gently pursed lips; species-appropriate affectionate muzzle for pets"},
+    {"slug":"09_love","caption":"爱你爱你","emotion":"love","expression":"Warm affectionate expression, softened eyes and gentle smile"},
+    {"slug":"10_agree","caption":"好好好好","emotion":"agree","expression":"Confident friendly agreement, a slight chin dip"},
+    {"slug":"11_received","caption":"收到收到","emotion":"received","expression":"Alert attentive acknowledgement with a slight friendly smile"},
+    {"slug":"12_neutral","caption":"在呢在呢","emotion":"neutral","expression":"Natural attentive expression, looking forward calmly"}
+  ]
+}

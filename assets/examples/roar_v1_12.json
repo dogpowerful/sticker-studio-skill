@@ -1,0 +1,146 @@
+{
+  "subject_type": "adult",
+  "reference_photos": [
+    "input/reference.png"
+  ],
+  "font": {
+    "path": "fonts/NotoSansSC-Bold.otf",
+    "source": "https://github.com/notofonts/noto-cjk",
+    "license": "SIL Open Font License 1.1"
+  },
+  "items": [
+    {
+      "slug": "01_ref_laugh",
+      "caption": "哈哈哈哈",
+      "emotion": "laugh",
+      "template": "ref_laugh",
+      "caption_parts": [
+        "哈",
+        "哈",
+        "哈",
+        "哈"
+      ]
+    },
+    {
+      "slug": "02_ref_chubby",
+      "caption": "胖子胖嘟嘟",
+      "emotion": "pout",
+      "template": "ref_chubby",
+      "caption_parts": [
+        "胖子",
+        "胖",
+        "嘟嘟"
+      ]
+    },
+    {
+      "slug": "03_ref_sleep",
+      "caption": "晚安",
+      "emotion": "sleepy",
+      "template": "ref_sleep",
+      "caption_parts": [
+        "晚",
+        "安"
+      ]
+    },
+    {
+      "slug": "04_ref_charge",
+      "caption": "冲啊",
+      "emotion": "agree",
+      "template": "ref_charge",
+      "caption_parts": [
+        "冲",
+        "啊"
+      ]
+    },
+    {
+      "slug": "05_ref_not_happy",
+      "caption": "不嘻嘻",
+      "emotion": "pout",
+      "template": "ref_not_happy",
+      "caption_parts": [
+        "不",
+        "嘻",
+        "嘻"
+      ]
+    },
+    {
+      "slug": "06_ref_praise",
+      "caption": "夸我！",
+      "emotion": "love",
+      "template": "ref_praise",
+      "caption_parts": [
+        "夸",
+        "我",
+        "！"
+      ]
+    },
+    {
+      "slug": "07_ref_reasonable",
+      "caption": "这合理吗？",
+      "emotion": "question",
+      "template": "ref_reasonable",
+      "caption_parts": [
+        "这",
+        "合",
+        "理",
+        "吗",
+        "？"
+      ]
+    },
+    {
+      "slug": "08_ref_hmph",
+      "caption": "哼！",
+      "emotion": "angry",
+      "template": "ref_hmph",
+      "caption_parts": [
+        "哼",
+        "！"
+      ]
+    },
+    {
+      "slug": "09_ref_happy",
+      "caption": "开心～",
+      "emotion": "laugh",
+      "template": "ref_happy",
+      "caption_parts": [
+        "开",
+        "心",
+        "～"
+      ]
+    },
+    {
+      "slug": "10_ref_skeptical",
+      "caption": "你最好是",
+      "emotion": "question",
+      "template": "ref_skeptical",
+      "caption_parts": [
+        "你最好",
+        "是"
+      ]
+    },
+    {
+      "slug": "11_ref_cry",
+      "caption": "呜呜呜呜…",
+      "emotion": "cry",
+      "template": "ref_cry",
+      "caption_parts": [
+        "呜",
+        "呜",
+        "呜",
+        "呜",
+        "…"
+      ]
+    },
+    {
+      "slug": "12_ref_thanks",
+      "caption": "谢谢～",
+      "emotion": "kiss",
+      "template": "ref_thanks",
+      "caption_parts": [
+        "谢",
+        "谢",
+        "～"
+      ]
+    }
+  ]
+}

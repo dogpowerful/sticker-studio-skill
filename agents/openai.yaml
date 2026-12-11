@@ -1,4 +1,4 @@
 interface:
   display_name: "表情工坊"
-  short_description: "从角色创意或真人照片制作16张卡通动态表情，含角色参考、帧对齐与素材打包"
-  default_prompt: "使用 $sticker-studio 制作一套16张动态表情包，先确认角色与动作配字，再用Codex内置生图生成、对齐并打包。"
+  short_description: "真人、宝宝与猫狗照片大头动态表情，兼容16张卡通专辑"
+  default_prompt: "使用 $sticker-studio 制作动态表情包。照片默认保留真实质感，先验证大头弹幕样品，独立排字并合成透明GIF；明确要求卡通专辑时沿用原流程。"

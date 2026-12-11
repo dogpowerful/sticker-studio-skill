@@ -1,0 +1,89 @@
+{
+  "id": "barrage_v1",
+  "revision": 2,
+  "limits": {
+    "min_items": 1,
+    "max_items": 12
+  },
+  "route": "photographic emotion cutouts + independently scrolling text",
+  "output": {
+    "size": 240,
+    "frames": 24,
+    "duration_ms": 80,
+    "webp": true,
+    "max_kb": 490
+  },
+  "layout": {
+    "style": "barrage",
+    "align": "none",
+    "head_fraction": 0.63,
+    "head_center": [
+      0.5,
+      0.51
+    ],
+    "head_z": 10,
+    "margin": 6
+  },
+  "barrage": {
+    "rows": 5,
+    "font_size": 35,
+    "gap": 5,
+    "stroke": 1,
+    "direction": "left",
+    "cycles": 1,
+    "margin": 10,
+    "stagger": 0.24
+  },
+  "head_motions": {
+    "laugh": {
+      "name": "bounce",
+      "amplitude": 2
+    },
+    "question": {
+      "name": "rotate",
+      "amplitude": 1.5
+    },
+    "angry": {
+      "name": "shake",
+      "amplitude": 1.5
+    },
+    "cry": {
+      "name": "sway",
+      "amplitude": 1.5
+    },
+    "neutral": {
+      "name": "none",
+      "amplitude": 0
+    },
+    "sleepy": {
+      "name": "breathe",
+      "amplitude": 1
+    },
+    "hungry": {
+      "name": "sway",
+      "amplitude": 1.5
+    },
+    "pout": {
+      "name": "sway",
+      "amplitude": 1.5
+    },
+    "kiss": {
+      "name": "pulse",
+      "amplitude": 1
+    },
+    "love": {
+      "name": "breathe",
+      "amplitude": 1
+    },
+    "agree": {
+      "name": "bounce",
+      "amplitude": 1.5
+    },
+    "received": {
+      "name": "bounce",
+      "amplitude": 1.5
+    }
+  },
+  "baseline_status": "frozen_by_user",
+  "frozen_on": "2026-12-11"
+}

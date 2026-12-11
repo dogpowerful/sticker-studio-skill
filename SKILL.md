@@ -1,11 +1,30 @@
 ---
 name: sticker-studio
-description: Create 16-image animated sticker albums from character ideas or real-person photo references, including cartoon character design, nine-frame sprite sheets, transparent GIFs, frame alignment and upload packaging.
+description: Use when creating animated stickers from character ideas or baby, adult, cat or dog photos, including photoreal head cutouts with Chinese barrage or roar typography, personal sticker sets, and 16-image cartoon albums.
 ---
 
 # 表情工坊 · Sticker Studio
 
-从角色方案到 16 张透明 GIF 与 `wechat_upload` 素材文件夹。默认使用 Codex 内置生图；脚本仅负责本地处理，不调用模型接口。依赖 Python 3.10+、Pillow。脚本相对本 skill 目录运行，产物写入用户项目。
+支持照片大头个人表情与原有16张卡通专辑。默认使用 Codex 内置生图；脚本仅负责本地处理，不调用模型接口。依赖 Python 3.10+、Pillow。脚本相对本 skill 目录运行，产物写入用户项目。
+
+## 先选择模式
+
+当前已固定两条生产使用基线：`barrage_v1` revision 2、`roar_v1` revision 3，详见 [固定管线说明](references/frozen-pipelines.md)。正式复用前运行 `python <skill>/scripts/verify_frozen_pipelines.py`；固定实现和模板不随新任务临时改写，改进另建v2。人物照片、配字、表情、字体及模板选择仍按任务配置，视觉验收逐批进行。已确认风格不重复审批。
+
+- **咆哮风 `roar_v1`**：用户说咆哮／咆啸风或要参考大字错落头像时，读取 [references/roar-v1.md](references/roar-v1.md)，使用 `scripts/roar_v1.py prepare/build`。单套1～12张，独立大字构图、文字与头像协同动效；每项layout、caption_parts控制不同排版，表情描述与文字对应。模板 `assets/examples/roar_v1_12.json`。先出4种构图供视觉确认，再扩展套装，不套用弹幕滚动。
+
+  新任务优先使用 [咆哮构图模板库](references/roar-templates.md)：12个截图参考构图＋4个扩展构图。每项用template选择，caption_parts逐字绑定；保留文字大小关系、旋转、头像大小与分布，不能退化成统一底部字幕。字体保持显式可替换，原图字体尚未确认。
+
+- **已固定管线 `barrage_v1`**：用户指定该名称、要求复用已确认的文字滚动弹幕，或要照片弹幕表情时，优先读取 [references/barrage-v1.md](references/barrage-v1.md)，使用 `scripts/barrage_v1.py prepare/build`。单套1～12张，12种预设及逐项自定义表情描述与文字；完整模板为 `assets/examples/barrage_v1_12.json`。固定五行重复文字向左滚动、真人／宠物头像前置、轻微头像动效、240px透明循环输出；不把头像晃动当作文字弹幕。配置位于 `assets/pipelines/barrage_v1.json`，不要临时重配或重新询问已确认版式；新主体仍做相似度与边缘检查。
+
+- **照片大头（宝宝／成人／猫／狗）**：用户要保留真实照片、提取大头、弹幕或咆哮风时，读取 [references/photo-head.md](references/photo-head.md)，使用 `scripts/photo_head.py`。默认真实照片质感、只保留头部，支持单张及任意数量；不自动转卡通、不加身体或白牌，不要求封面横幅。未指定照片风格时采用此模式；用户只说“提取”时仅交付提取结果。
+- **卡通专辑**：用户明确要卡通化照片或角色专辑时，沿用下文16张、九帧、躯干与白牌流程。照片卡通化细节见 [references/photo-to-cartoon.md](references/photo-to-cartoon.md)。
+
+照片缺少可用原图时，可先优化和做合成测试；截图中出现的人或宠物不自动成为身份素材。实际查看1～3张用户原图，检查单主体、近正面、清晰、无遮挡；目标不明或照片不合格时说明具体原因。保留脸型、五官比例、年龄感、发际线、肤色及宠物耳形、口鼻、毛色和花纹。宠物不能套用人脸五官或改变品种外观。
+
+新主体默认先做少量静态预览，再动画；明确记录何时已获用户授权，用户已指定数量及自动完成范围时遵从。用户只要求固定管线时不擅自扩展套装。`barrage_v1` 和 `roar_v1` 已按用户请求固定当前基线；其他路线仍按实验处理。比较生成路线时必须区分真实模型实验和工程合成测试，无实际结果不宣布最佳路线。早期工程测试范围见 [docs/photo-head-design.md](docs/photo-head-design.md)。
+
+以下各节适用于原有卡通专辑模式。
 
 ## 方案与授权
 

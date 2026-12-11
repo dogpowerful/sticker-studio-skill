@@ -1,0 +1,6 @@
+Create photographic HEAD ONLY emotion assets of the SAME {{subject}} in the supplied original identity photos. Preserve natural age, facial proportions, original hairline, skin/fur, ear shape, muzzle and distinctive markings. No beautifying, cartoon, illustration or doll style. For pets preserve whiskers and species anatomy; no human lips or human teeth.
+Observed identity constraints: {{identity_constraints}}
+Layout of emotion assets: {{layout}}
+Emotions in row-major order:
+{{expressions}}
+Each head centered with generous empty margins, complete hair/fur/ears and chin; no neck, shoulders or body. Real transparent alpha, no white matte, outline, shadow, checkerboard, grid lines, numbering or text. The final style is Chinese ROAR typography: independently rendered oversized bold black text, varied scale/rotation, head and type overlapping in a playful composition. Generate only the emotion heads here, never bake text into these assets. This grid holds DIFFERENT EMOTIONS, not temporal animation frames. Reference marketing screenshots constrain composition only, never identity.

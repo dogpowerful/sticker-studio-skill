@@ -1,0 +1,785 @@
+{
+  "schema_version": 1,
+  "font_status": "replaceable; exact reference typeface unconfirmed",
+  "templates": {
+    "ref_laugh": {
+      "name": "大小哈环绕",
+      "origin": "reference",
+      "caption": "哈哈哈哈",
+      "parts": [
+        "哈",
+        "哈",
+        "哈",
+        "哈"
+      ],
+      "emotion": "laugh",
+      "head_center": [
+        0.64,
+        0.35
+      ],
+      "head_fraction": 0.6,
+      "slots": [
+        {
+          "box": [
+            0.13,
+            0.28,
+            0.23,
+            0.25
+          ],
+          "angle": 15,
+          "z": 0
+        },
+        {
+          "box": [
+            0.32,
+            0.46,
+            0.13,
+            0.14
+          ],
+          "angle": 4,
+          "z": 0
+        },
+        {
+          "box": [
+            0.16,
+            0.65,
+            0.27,
+            0.24
+          ],
+          "angle": 12,
+          "z": 0
+        },
+        {
+          "box": [
+            0.43,
+            0.64,
+            0.3,
+            0.26
+          ],
+          "angle": -5,
+          "z": 0
+        }
+      ]
+    },
+    "ref_chubby": {
+      "name": "胖字大小组合",
+      "origin": "reference",
+      "caption": "胖子胖嘟嘟",
+      "parts": [
+        "胖子",
+        "胖",
+        "嘟嘟"
+      ],
+      "emotion": "pout",
+      "head_center": [
+        0.67,
+        0.34
+      ],
+      "head_fraction": 0.58,
+      "slots": [
+        {
+          "box": [
+            0.1,
+            0.2,
+            0.31,
+            0.24
+          ],
+          "angle": 14,
+          "z": 0
+        },
+        {
+          "box": [
+            0.09,
+            0.53,
+            0.36,
+            0.36
+          ],
+          "angle": 3,
+          "z": 0
+        },
+        {
+          "box": [
+            0.44,
+            0.69,
+            0.42,
+            0.18
+          ],
+          "angle": 6,
+          "z": 0
+        }
+      ]
+    },
+    "ref_sleep": {
+      "name": "晚安上下组合",
+      "origin": "reference",
+      "caption": "晚安",
+      "parts": [
+        "晚",
+        "安"
+      ],
+      "emotion": "sleepy",
+      "head_center": [
+        0.66,
+        0.32
+      ],
+      "head_fraction": 0.52,
+      "slots": [
+        {
+          "box": [
+            0.1,
+            0.46,
+            0.42,
+            0.4
+          ],
+          "angle": 12,
+          "z": 0
+        },
+        {
+          "box": [
+            0.49,
+            0.62,
+            0.39,
+            0.26
+          ],
+          "angle": 3,
+          "z": 0
+        }
+      ]
+    },
+    "ref_charge": {
+      "name": "冲字冲出",
+      "origin": "reference",
+      "caption": "冲啊",
+      "parts": [
+        "冲",
+        "啊"
+      ],
+      "emotion": "agree",
+      "head_center": [
+        0.67,
+        0.36
+      ],
+      "head_fraction": 0.6,
+      "slots": [
+        {
+          "box": [
+            0.09,
+            0.29,
+            0.43,
+            0.54
+          ],
+          "angle": 12,
+          "z": 0
+        },
+        {
+          "box": [
+            0.49,
+            0.7,
+            0.36,
+            0.2
+          ],
+          "angle": -3,
+          "z": 0
+        }
+      ]
+    },
+    "ref_not_happy": {
+      "name": "不与嘻嘻大小错落",
+      "origin": "reference",
+      "caption": "不嘻嘻",
+      "parts": [
+        "不",
+        "嘻",
+        "嘻"
+      ],
+      "emotion": "pout",
+      "head_center": [
+        0.66,
+        0.37
+      ],
+      "head_fraction": 0.57,
+      "slots": [
+        {
+          "box": [
+            0.1,
+            0.26,
+            0.32,
+            0.37
+          ],
+          "angle": 12,
+          "z": 0
+        },
+        {
+          "box": [
+            0.12,
+            0.64,
+            0.32,
+            0.28
+          ],
+          "angle": 4,
+          "z": 0
+        },
+        {
+          "box": [
+            0.46,
+            0.67,
+            0.32,
+            0.27
+          ],
+          "angle": -3,
+          "z": 0
+        }
+      ]
+    },
+    "ref_praise": {
+      "name": "夸我头像置顶",
+      "origin": "reference",
+      "caption": "夸我！",
+      "parts": [
+        "夸",
+        "我",
+        "！"
+      ],
+      "emotion": "love",
+      "head_center": [
+        0.5,
+        0.31
+      ],
+      "head_fraction": 0.56,
+      "slots": [
+        {
+          "box": [
+            0.13,
+            0.61,
+            0.33,
+            0.3
+          ],
+          "angle": 10,
+          "z": 0
+        },
+        {
+          "box": [
+            0.45,
+            0.61,
+            0.32,
+            0.3
+          ],
+          "angle": 5,
+          "z": 0
+        },
+        {
+          "box": [
+            0.78,
+            0.58,
+            0.12,
+            0.3
+          ],
+          "angle": -10,
+          "z": 0
+        }
+      ]
+    },
+    "ref_reasonable": {
+      "name": "这合理吗逐字拼排",
+      "origin": "reference",
+      "caption": "这合理吗？",
+      "parts": [
+        "这",
+        "合",
+        "理",
+        "吗",
+        "？"
+      ],
+      "emotion": "question",
+      "head_center": [
+        0.24,
+        0.72
+      ],
+      "head_fraction": 0.4,
+      "slots": [
+        {
+          "box": [
+            0.17,
+            0.065,
+            0.17,
+            0.19
+          ],
+          "angle": 16,
+          "z": 0
+        },
+        {
+          "box": [
+            0.19,
+            0.25,
+            0.25,
+            0.24
+          ],
+          "angle": 13,
+          "z": 0
+        },
+        {
+          "box": [
+            0.45,
+            0.17,
+            0.33,
+            0.35
+          ],
+          "angle": 7,
+          "z": 0
+        },
+        {
+          "box": [
+            0.45,
+            0.54,
+            0.28,
+            0.29
+          ],
+          "angle": 7,
+          "z": 0
+        },
+        {
+          "box": [
+            0.73,
+            0.51,
+            0.2,
+            0.35
+          ],
+          "angle": -9,
+          "z": 0
+        }
+      ]
+    },
+    "ref_hmph": {
+      "name": "大哼压头像",
+      "origin": "reference",
+      "caption": "哼！",
+      "parts": [
+        "哼",
+        "！"
+      ],
+      "emotion": "angry",
+      "head_center": [
+        0.7,
+        0.7
+      ],
+      "head_fraction": 0.52,
+      "slots": [
+        {
+          "box": [
+            0.12,
+            0.15,
+            0.56,
+            0.56
+          ],
+          "angle": 10,
+          "z": 0
+        },
+        {
+          "box": [
+            0.69,
+            0.07,
+            0.18,
+            0.34
+          ],
+          "angle": -18,
+          "z": 0
+        }
+      ]
+    },
+    "ref_happy": {
+      "name": "开字大心字小",
+      "origin": "reference",
+      "caption": "开心～",
+      "parts": [
+        "开",
+        "心",
+        "～"
+      ],
+      "emotion": "laugh",
+      "head_center": [
+        0.66,
+        0.35
+      ],
+      "head_fraction": 0.57,
+      "slots": [
+        {
+          "box": [
+            0.1,
+            0.35,
+            0.34,
+            0.42
+          ],
+          "angle": 13,
+          "z": 0
+        },
+        {
+          "box": [
+            0.24,
+            0.7,
+            0.32,
+            0.21
+          ],
+          "angle": 2,
+          "z": 0
+        },
+        {
+          "box": [
+            0.58,
+            0.79,
+            0.26,
+            0.1
+          ],
+          "angle": 1,
+          "z": 0
+        }
+      ]
+    },
+    "ref_skeptical": {
+      "name": "你最好是大小分层",
+      "origin": "reference",
+      "caption": "你最好是",
+      "parts": [
+        "你最好",
+        "是"
+      ],
+      "emotion": "question",
+      "head_center": [
+        0.7,
+        0.66
+      ],
+      "head_fraction": 0.52,
+      "slots": [
+        {
+          "box": [
+            0.1,
+            0.12,
+            0.72,
+            0.22
+          ],
+          "angle": -5,
+          "z": 0
+        },
+        {
+          "box": [
+            0.13,
+            0.43,
+            0.36,
+            0.47
+          ],
+          "angle": 6,
+          "z": 0
+        }
+      ]
+    },
+    "ref_cry": {
+      "name": "哭字逐级缩小",
+      "origin": "reference",
+      "caption": "呜呜呜呜…",
+      "parts": [
+        "呜",
+        "呜",
+        "呜",
+        "呜",
+        "…"
+      ],
+      "emotion": "cry",
+      "head_center": [
+        0.55,
+        0.4
+      ],
+      "head_fraction": 0.61,
+      "slots": [
+        {
+          "box": [
+            0.1,
+            0.66,
+            0.25,
+            0.27
+          ],
+          "angle": 4,
+          "z": 0
+        },
+        {
+          "box": [
+            0.36,
+            0.77,
+            0.14,
+            0.16
+          ],
+          "angle": 2,
+          "z": 0
+        },
+        {
+          "box": [
+            0.5,
+            0.8,
+            0.11,
+            0.13
+          ],
+          "angle": 1,
+          "z": 0
+        },
+        {
+          "box": [
+            0.61,
+            0.82,
+            0.09,
+            0.11
+          ],
+          "angle": 0,
+          "z": 0
+        },
+        {
+          "box": [
+            0.71,
+            0.87,
+            0.13,
+            0.04
+          ],
+          "angle": 0,
+          "z": 0
+        }
+      ]
+    },
+    "ref_thanks": {
+      "name": "谢谢斜向叠排",
+      "origin": "reference",
+      "caption": "谢谢～",
+      "parts": [
+        "谢",
+        "谢",
+        "～"
+      ],
+      "emotion": "kiss",
+      "head_center": [
+        0.67,
+        0.35
+      ],
+      "head_fraction": 0.54,
+      "slots": [
+        {
+          "box": [
+            0.12,
+            0.29,
+            0.31,
+            0.33
+          ],
+          "angle": 14,
+          "z": 0
+        },
+        {
+          "box": [
+            0.17,
+            0.63,
+            0.33,
+            0.29
+          ],
+          "angle": 6,
+          "z": 0
+        },
+        {
+          "box": [
+            0.56,
+            0.77,
+            0.28,
+            0.1
+          ],
+          "angle": 0,
+          "z": 0
+        }
+      ]
+    },
+    "ext_received": {
+      "name": "收到右上头像",
+      "origin": "extension",
+      "caption": "收到！",
+      "parts": [
+        "收",
+        "到",
+        "！"
+      ],
+      "emotion": "received",
+      "head_center": [
+        0.69,
+        0.31
+      ],
+      "head_fraction": 0.48,
+      "slots": [
+        {
+          "box": [
+            0.11,
+            0.21,
+            0.34,
+            0.39
+          ],
+          "angle": 10,
+          "z": 0
+        },
+        {
+          "box": [
+            0.32,
+            0.58,
+            0.36,
+            0.32
+          ],
+          "angle": 4,
+          "z": 0
+        },
+        {
+          "box": [
+            0.73,
+            0.63,
+            0.13,
+            0.27
+          ],
+          "angle": -8,
+          "z": 0
+        }
+      ]
+    },
+    "ext_reject": {
+      "name": "拒绝左右包围",
+      "origin": "extension",
+      "caption": "不可以！",
+      "parts": [
+        "不",
+        "可以",
+        "！"
+      ],
+      "emotion": "angry",
+      "head_center": [
+        0.64,
+        0.4
+      ],
+      "head_fraction": 0.53,
+      "slots": [
+        {
+          "box": [
+            0.09,
+            0.24,
+            0.32,
+            0.39
+          ],
+          "angle": 12,
+          "z": 0
+        },
+        {
+          "box": [
+            0.14,
+            0.69,
+            0.59,
+            0.22
+          ],
+          "angle": 3,
+          "z": 0
+        },
+        {
+          "box": [
+            0.78,
+            0.66,
+            0.12,
+            0.26
+          ],
+          "angle": -10,
+          "z": 0
+        }
+      ]
+    },
+    "ext_cheer": {
+      "name": "加油上扬",
+      "origin": "extension",
+      "caption": "加油！",
+      "parts": [
+        "加",
+        "油",
+        "！"
+      ],
+      "emotion": "agree",
+      "head_center": [
+        0.28,
+        0.32
+      ],
+      "head_fraction": 0.48,
+      "slots": [
+        {
+          "box": [
+            0.5,
+            0.16,
+            0.32,
+            0.36
+          ],
+          "angle": 10,
+          "z": 0
+        },
+        {
+          "box": [
+            0.25,
+            0.6,
+            0.4,
+            0.31
+          ],
+          "angle": 6,
+          "z": 0
+        },
+        {
+          "box": [
+            0.73,
+            0.62,
+            0.14,
+            0.26
+          ],
+          "angle": -12,
+          "z": 0
+        }
+      ]
+    },
+    "ext_shocked": {
+      "name": "震惊问叹",
+      "origin": "extension",
+      "caption": "什么？！",
+      "parts": [
+        "什么",
+        "？",
+        "！"
+      ],
+      "emotion": "question",
+      "head_center": [
+        0.3,
+        0.65
+      ],
+      "head_fraction": 0.51,
+      "slots": [
+        {
+          "box": [
+            0.15,
+            0.12,
+            0.66,
+            0.27
+          ],
+          "angle": 7,
+          "z": 0
+        },
+        {
+          "box": [
+            0.58,
+            0.47,
+            0.22,
+            0.37
+          ],
+          "angle": -6,
+          "z": 0
+        },
+        {
+          "box": [
+            0.78,
+            0.54,
+            0.12,
+            0.3
+          ],
+          "angle": -10,
+          "z": 0
+        }
+      ]
+    }
+  }
+}
