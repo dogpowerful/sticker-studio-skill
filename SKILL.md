@@ -9,7 +9,7 @@ description: Use when creating animated stickers from character ideas or baby, a
 
 ## 先选择模式
 
-当前已固定两条生产使用基线：`barrage_v1` revision 2、`roar_v1` revision 3，详见 [固定管线说明](references/frozen-pipelines.md)。正式复用前运行 `python <skill>/scripts/verify_frozen_pipelines.py`；固定实现和模板不随新任务临时改写，改进另建v2。人物照片、配字、表情、字体及模板选择仍按任务配置，视觉验收逐批进行。已确认风格不重复审批。
+当前已固定两条生产使用基线：`barrage_v1` revision 2、`roar_v1` revision 4，详见 [固定管线说明](references/frozen-pipelines.md)。正式复用前运行 `python <skill>/scripts/verify_frozen_pipelines.py`；固定实现和模板不随新任务临时改写，改进另建v2。人物照片、配字、表情、字体及模板选择仍按任务配置，视觉验收逐批进行。已确认风格不重复审批。谢谢默认自然微笑致谢，不使用亲亲／嘟嘴素材。
 
 - **咆哮风 `roar_v1`**：用户说咆哮／咆啸风或要参考大字错落头像时，读取 [references/roar-v1.md](references/roar-v1.md)，使用 `scripts/roar_v1.py prepare/build`。单套1～12张，独立大字构图、文字与头像协同动效；每项layout、caption_parts控制不同排版，表情描述与文字对应。模板 `assets/examples/roar_v1_12.json`。先出4种构图供视觉确认，再扩展套装，不套用弹幕滚动。
 

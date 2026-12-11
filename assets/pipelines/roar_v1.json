@@ -1,6 +1,6 @@
 {
   "id": "roar_v1",
-  "revision": 3,
+  "revision": 4,
   "visual_review": "current template baseline frozen by user; new-job visual review required",
   "output": {
     "size": 240,
@@ -146,5 +146,6 @@
   },
   "composition_templates": "assets/templates/roar_templates.json",
   "baseline_status": "frozen_by_user",
-  "frozen_on": "2026-12-11"
+  "frozen_on": "2026-12-11",
+  "revision_note": "User correction: thanks uses a grateful natural smile, not a kiss. Layout unchanged."
 }

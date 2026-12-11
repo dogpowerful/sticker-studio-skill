@@ -134,13 +134,14 @@
     {
       "slug": "12_ref_thanks",
       "caption": "谢谢～",
-      "emotion": "kiss",
+      "emotion": "received",
       "template": "ref_thanks",
       "caption_parts": [
         "谢",
         "谢",
         "～"
-      ]
+      ],
+      "expression": "A polite grateful smile, soft appreciative eyes, relaxed natural lips; no puckered lips or kissing gesture."
     }
   ]
 }

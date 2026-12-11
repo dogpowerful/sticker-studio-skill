@@ -25,6 +25,8 @@
 
 ## 调用与定制
 
+`ref_thanks`默认表情为自然微笑致谢，expression明确要求嘴唇放松、无嘟嘴或亲吻；不能因为示例截图中有嘟嘴头像就把“谢谢”与亲亲绑定。实际生成仍需核对素材表情。
+
 ```json
 {"slug":"question","caption":"这合理吗？","emotion":"question",
  "template":"ref_reasonable","caption_parts":["这","合","理","吗","？"]}

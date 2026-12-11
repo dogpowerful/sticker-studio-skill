@@ -550,7 +550,7 @@
         "谢",
         "～"
       ],
-      "emotion": "kiss",
+      "emotion": "received",
       "head_center": [
         0.67,
         0.35
@@ -587,7 +587,8 @@
           "angle": 0,
           "z": 0
         }
-      ]
+      ],
+      "expression": "A polite grateful smile, soft appreciative eyes, relaxed natural lips; no puckered lips or kissing gesture."
     },
     "ext_received": {
       "name": "收到右上头像",

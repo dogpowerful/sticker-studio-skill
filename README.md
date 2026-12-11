@@ -2,13 +2,21 @@
 
 把角色或真人、宝宝、猫狗照片，做成动态表情。
 
-表情工坊是一个用于 Codex 的 skill。从角色设定和动作配字开始，使用 Codex 内置生图生成九帧分镜，再完成透明 GIF 合成、对齐与素材打包。
+表情工坊是一个用于 Codex 的 Skill。内置生图工具生成情绪头像或九帧分镜，本地 Python 脚本完成文字排版、动画合成、对齐与素材打包。脚本本身不调用模型 API。
 
 ## V2 照片大头个人模式
 
 **当前已固定两条管线：[barrage_v1 与 roar_v1](references/frozen-pipelines.md)**。当前实现、prompt和模板有版本校验值；运行 `python scripts/verify_frozen_pipelines.py` 检查基线，后续改版另建v2。两条均支持单套1～12张，仍允许按任务设置主体、表情、文字和模板。
 
-新增 **[roar_v1 咆哮风](references/roar-v1.md)**：真实大头＋超大倾斜粗黑字，支持冲击、错落、疑问拼排和上下组合四种构图；文字可独立弹跳、缩放、轻震。单套1～12张，表情／文字可自定义，先制作4张不同构图检查效果。使用 `scripts/roar_v1.py prepare/build`；“咆啸风”为同一类型别称。
+| 模式 | 固定版本／入口 | 单套数量 | 主要效果 |
+|---|---|---|---|
+| 照片弹幕风 | `barrage_v1` revision 2 | 1～12张 | 五行文字向左滚动，真实头像前置轻动 |
+| 照片咆哮风 | `roar_v1` revision 4 | 1～12张 | 逐字大小、旋转、错落构图与独立头像位置 |
+| 卡通角色专辑 | `sticker_pipeline.py` | 16张 | 身份锚点、九帧分镜、躯干对齐与专辑打包 |
+
+咆哮风 revision 4 已将“谢谢～”改为自然微笑致谢，不使用亲亲／嘟嘴表情。字体显式可配置，当前候选荆南波波黑不代表已识别参考截图的原字体。
+
+**[roar_v1 咆哮风](references/roar-v1.md)**：真实大头＋超大倾斜粗黑字，文字可独立弹跳、缩放、轻震；“咆啸风”为同一类型别称。使用 `scripts/roar_v1.py prepare/build`，新任务优先使用逐字构图模板，旧版四种通用layout仅用于兼容和复现。
 
 咆哮风另有 **[12参考＋4扩展构图模板](references/roar-templates.md)**，可按名称选择逐字布局与头像位置；使用`template`和`caption_parts`，不再只能套用四种通用版式。完整12参考模板任务见`assets/examples/roar_v1_12.json`。
 
@@ -16,7 +24,7 @@
 
 `barrage_v1`单套支持 **1～12张**，可自定义每张文字和具体表情描述，并有12种情绪预设。[完整12张任务模板](assets/examples/barrage_v1_12.json)可复制到项目修改；12张可走3行×4列情绪网格或独立头像素材，原有16张卡通专辑不受此数量上限影响。
 
-新增保留真实照片质感的弹幕／咆哮模式，支持单张或任意数量。接受宝宝、成人、猫、狗的1～3张原图；照片默认走保真大头，明确要求卡通时保留原卡通专辑流程。
+两条照片管线均支持单张至12张，接受宝宝、成人、猫、狗的1～3张原图；照片默认走保真大头，明确要求卡通时保留原卡通专辑流程。每张具体表情描述与文字逐项绑定，不能只换文案、始终复用同一个开心头像。
 
 新增 `scripts/photo_head.py`：支持已有透明头部或显式灰度头部蒙版提取、头部中心／人工二维锚点对齐、中文独立分层排版、循环动效、透明GIF、PNG、可选动态WebP、深浅底HTML预览与ZIP。脚本不自动检测／分割照片中的头部；不透明原图先用内置图像编辑提取或提供经检查的蒙版，不按白色像素删背景。字体必须明确来源和许可。
 
@@ -26,16 +34,38 @@
 静态构图合格后再做透明动图，确认效果后再扩展套装。
 ```
 
+需要完整套装时可直接指定：
+
+```text
+使用 $sticker-studio 的 barrage_v1，参考我上传的照片做12张弹幕风动图。
+每张表情与文字对应，沿用固定滚动文字管线，输出透明GIF、预览和ZIP。
+```
+
+```text
+使用 $sticker-studio 的 roar_v1，参考我上传的照片做12张咆哮风动图。
+从模板库选择逐字构图，调整头像分布；谢谢用自然微笑致谢。
+```
+
+本地处理示例（路径相对任务JSON；先填入实际照片、字体和许可信息）：
+
+```text
+python <skill>/scripts/verify_frozen_pipelines.py
+python <skill>/scripts/barrage_v1.py prepare --job <project>/job.json --out <project>/experiments/barrage-001
+python <skill>/scripts/barrage_v1.py build --job <project>/experiments/barrage-001/job.json --out <project>/result/barrage-001
+```
+
+咆哮风将命令中的 `barrage_v1.py` 替换为 `roar_v1.py`。`prepare`保存照片副本、Prompt和待填写日志，**不会调用模型**；用Codex内置生图生成素材，登记逐项asset或情绪网格sheet及实际生成记录后，再执行build。输出目录必须不存在，修复时保留旧版。
+
 配置与运行命令见 [照片大头指南](references/photo-head.md)，工程设计与范围见 [设计记录](docs/photo-head-design.md)。原有16张微信专辑仍使用 `sticker_pipeline.py`，参数与校验不变。以下历史展示及16张安装／用法示例适用于卡通专辑。
 
-早期完成了合成工程测试和几何测试猫的A/B/C对比；随后用用户提供的成年真人照片完成4张AI情绪头像＋滚动文字动画，并获用户确认固化为barrage_v1。宝宝／猫／狗尚未完成照片效果验收，不由真人样品推断跨主体相似度或AI路线最优。复现早期合成演示：
+已用同一成年真人照片完成弹幕风和咆哮风各12张制作，按用户请求固定当前基线；原始照片及实验记录保存在私有目录。宝宝／猫／狗尚未完成照片效果验收，不由真人样品推断跨主体相似度或AI路线最优。早期合成工程测试可用以下命令复现：
 
 ```text
 python -m unittest discover -s scripts -p "test_*.py" -v
 python scripts/demo_photo_head.py --out build/photo-head-demo-v1 --font <具备OFL许可的Noto中文字体路径>
 ```
 
-结果位于指定目录的`comparison.html`，四张弹幕样品位于`a/preview.html`。输出目录需不存在；原图、中间图与实验结果默认不提交到Git。
+合成演示结果位于指定目录的`comparison.html`，四张几何测试猫样品位于`a/preview.html`，不是真人效果样品。输出目录需不存在；原图、中间图与实验记录默认不提交到Git。
 
 ## 生成效果
 
@@ -47,6 +77,10 @@ python scripts/demo_photo_head.py --out build/photo-head-demo-v1 --font <具备O
 |---|---|
 | ![弹幕风·哈哈哈哈](docs/media/photo-stickers/barrage-laugh.gif) | ![咆哮风·哼！](docs/media/photo-stickers/roar-hmph.gif) |
 | ![弹幕风·疑问](docs/media/photo-stickers/barrage-question.gif) | ![咆哮风·哭泣](docs/media/photo-stickers/roar-cry.gif) |
+
+“谢谢～”使用自然微笑致谢：
+
+![咆哮风·微笑致谢](docs/media/photo-stickers/roar-thanks.gif)
 
 均为240×240、1.92秒无限循环。咆哮风使用荆南波波黑候选字形，未认定为参考图的原字体；这组示例不代表其他主体或API生图效果已验证。
 
@@ -138,6 +172,10 @@ python -m pip install Pillow
 
 ## 你会拿到什么
 
+照片模式的每套输出位于`result/`：`gif/`透明动图、`png/`静态图、按配置输出的`webp/`、深浅背景`preview.html`、`stickers.zip`及私有生成／质量记录。个人套装不强制生成封面、图标和横幅；交付ZIP不包含原照片和生成日志。
+
+原16张卡通专辑继续输出以下内容：
+
 | 文件 | 用途 |
 |---|---|
 | `main/01.gif` 至 `16.gif` | 16 张透明动态表情 |
@@ -159,3 +197,16 @@ python -m pip install Pillow
 当前打包器使用 240px 九帧透明 GIF、120px 缩略图、240px 封面、50px 图标及 750×400 横幅配置。技术校验通过不代表平台审核通过。
 
 需要手动处理已有分镜时，参阅 [输入格式与输出说明](references/manifest.md)；生成约束见 [分镜与提示词说明](references/generation.md)。
+
+## 验证与项目范围
+
+```text
+python scripts/verify_frozen_pipelines.py
+python -m unittest discover -s scripts -p "test_*.py" -v
+```
+
+基线检查用于发现固定实现与模板的意外漂移，字体文件和任务素材另记实际哈希。自动校验不能替代相似度、文字、毛发边缘及实际播放检查；播放未验收时保持pending。
+
+`build/`、`experiments/`、`result/`、`input/`、`private/`和环境密钥文件默认忽略。公开示例只使用用户已授权上传的生成成品，不上传原照片、参考截图或对比图。
+
+当前仓库是Codex Skill和本地处理工具，尚未实现SaaS网站、支付或Cloudflare服务。未来API版本需独立验证，不能直接沿用内置生图工具的效果和费用结论。

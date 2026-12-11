@@ -16,20 +16,21 @@
       }
     },
     "roar_v1": {
-      "revision": 3,
+      "revision": 4,
       "status": "frozen_by_user",
       "frozen_on": "2026-12-11",
       "files": {
-        "assets/examples/roar_v1_12.json": "7fa09dff0084237fe84d7cf5506710c0660bfe5b4bbd0cca91025cb480a12240",
-        "assets/pipelines/roar_v1.json": "fa37c84979845f4f28c8657507953ea168f02e8caf7f7c6fe9cf86ad69b20450",
+        "assets/examples/roar_v1_12.json": "81f159ad2cb48cbe0b8518907f54fe07e5ba29d1e4fe52b15bc1f86646058eea",
+        "assets/pipelines/roar_v1.json": "e55374da050d65ce58e4a681dadea42fe6aaaebf1426402ee2977bf1cc7d3966",
         "assets/prompts/roar_v1.txt": "4756be792b383d5221c8459148316ae2d2c345612f4a381edbf8d0088ec354f5",
-        "assets/templates/roar_templates.json": "9ec4b4a735e37a423aceeca584b094243ae07e2f94859a8be67eeab791e80428",
+        "assets/templates/roar_templates.json": "d3abfd28bc066a6a95c0410cbad0fa7ef599c42833eedb352b53b59e8a7a2b0c",
         "scripts/barrage_v1.py": "7e14278269d4fd8f1037ee4c4c579b481f6955d94297e43fa3cb8f863e0f439b",
         "scripts/pack_wechat.py": "297514ad44ca3a077051ed3eac3da11542bc771c7a87bc87613ed014f914e35d",
         "scripts/photo_head.py": "233748fc87ae72e16def26e71376e9169172544ec124292bdeecb5d6130ecbe6",
         "scripts/roar_v1.py": "f36d7287712edd8e22b81a128e083b131b58c1f9a1fd7bf7a0dd26a5946ec72f",
         "assets/pipelines/barrage_v1.json": "595ae003ed2e26d933da6b76c390ad24967a69545d9b7f113920e950093f6bb7"
-      }
+      },
+      "revision_note": "Explicit user correction of thanks expression; layout unchanged."
     }
   }
 }

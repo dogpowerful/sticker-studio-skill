@@ -80,5 +80,13 @@ class RoarTests(unittest.TestCase):
             item['caption_parts']=['wrong']
             with self.assertRaisesRegex(ValueError,'caption'): r.compile_job(job,root)
 
+    def test_thanks_uses_grateful_smile_instead_of_kiss(self):
+        templates=json.loads(r.CATALOG.read_text(encoding='utf-8'))['templates']
+        example=json.loads((r.ROOT/'assets/examples/roar_v1_12.json').read_text(encoding='utf-8'))
+        thanks=next(i for i in example['items'] if i['template']=='ref_thanks')
+        self.assertNotEqual(templates['ref_thanks']['emotion'],'kiss')
+        self.assertNotEqual(thanks['emotion'],'kiss')
+        self.assertIn('grateful',thanks['expression'])
+
 
 if __name__=='__main__': unittest.main()
