@@ -84,6 +84,20 @@ python scripts/demo_photo_head.py --out build/photo-head-demo-v1 --font <具备O
 
 均为240×240、1.92秒无限循环。咆哮风使用荆南波波黑候选字形，未认定为参考图的原字体；这组示例不代表其他主体或API生图效果已验证。
 
+### 两套完整成品与生成素材
+
+已公开两套各12张的完整生成结果，咆哮风采用“谢谢～”自然微笑致谢修正版。
+
+| 内容 | 查看／下载 |
+|---|---|
+| 弹幕风12张 | [动态总览](examples/photo-sticker-sets/barrage/overview.gif) · [逐张GIF](examples/photo-sticker-sets/barrage/gif/) · [ZIP](examples/photo-sticker-sets/barrage/stickers.zip) |
+| 咆哮风12张 | [动态总览](examples/photo-sticker-sets/roar/overview.gif) · [逐张GIF](examples/photo-sticker-sets/roar/gif/) · [ZIP](examples/photo-sticker-sets/roar/stickers.zip) |
+| 两套合并下载 | [24张完整包](examples/photo-sticker-sets/both-sets.zip) |
+| 生成素材 | [16张情绪头像](examples/photo-sticker-sets/expression-assets/) · [4张AI情绪网格](examples/photo-sticker-sets/generated-sheets/) |
+| 逐张展示与文件说明 | [完整效果目录](examples/photo-sticker-sets/README.md) |
+
+目录另含PNG、动态WebP和本地深浅底HTML预览。GitHub源码页不执行HTML，下载ZIP后可打开其中的preview.html。仅公开此次授权的生成素材与成品，原始照片、参考截图、对比图、私有任务和生成日志仍保留在私有目录。
+
 ### 卡通角色专辑
 
 下面是实际生成的「三花猫的日常营业」，同一套 16 张表情放在一张 GIF 中展示：

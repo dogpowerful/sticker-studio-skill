@@ -1,0 +1,741 @@
+{
+  "description": "User-authorized generated assets and final outputs only; no original photos or style-reference screenshots.",
+  "sets": {
+    "barrage": {
+      "pipeline_id": "barrage_v1",
+      "revision": 2,
+      "font": {
+        "file_name": "Noto Sans SC Bold (TrueType).otf",
+        "sha256": "d1961be1161ea1be08496c920862d06ea5c23a757628f4fd69368de1d9f51bed",
+        "license": "SIL Open Font License 1.1",
+        "source": "https://github.com/notofonts/noto-cjk"
+      },
+      "count": 12,
+      "size": [
+        240,
+        240
+      ],
+      "loop_ms": 1920,
+      "items": [
+        {
+          "slug": "01_laugh",
+          "caption": "哈哈哈哈",
+          "emotion": "laugh",
+          "template": null,
+          "asset": "expression-assets/laugh.png",
+          "gif": "barrage/gif/01_laugh.gif"
+        },
+        {
+          "slug": "02_question",
+          "caption": "？？？？",
+          "emotion": "question",
+          "template": null,
+          "asset": "expression-assets/question.png",
+          "gif": "barrage/gif/02_question.gif"
+        },
+        {
+          "slug": "03_angry",
+          "caption": "气气气气",
+          "emotion": "angry",
+          "template": null,
+          "asset": "expression-assets/angry.png",
+          "gif": "barrage/gif/03_angry.gif"
+        },
+        {
+          "slug": "04_cry",
+          "caption": "哭哭哭哭",
+          "emotion": "cry",
+          "template": null,
+          "asset": "expression-assets/cry.png",
+          "gif": "barrage/gif/04_cry.gif"
+        },
+        {
+          "slug": "05_sleepy",
+          "caption": "困困困困",
+          "emotion": "sleepy",
+          "template": null,
+          "asset": "expression-assets/sleepy.png",
+          "gif": "barrage/gif/05_sleepy.gif"
+        },
+        {
+          "slug": "06_hungry",
+          "caption": "馋馋馋馋",
+          "emotion": "hungry",
+          "template": null,
+          "asset": "expression-assets/hungry.png",
+          "gif": "barrage/gif/06_hungry.gif"
+        },
+        {
+          "slug": "07_pout",
+          "caption": "委屈委屈",
+          "emotion": "pout",
+          "template": null,
+          "asset": "expression-assets/pout.png",
+          "gif": "barrage/gif/07_pout.gif"
+        },
+        {
+          "slug": "08_kiss",
+          "caption": "亲亲亲亲",
+          "emotion": "kiss",
+          "template": null,
+          "asset": "expression-assets/kiss.png",
+          "gif": "barrage/gif/08_kiss.gif"
+        },
+        {
+          "slug": "09_love",
+          "caption": "爱你爱你",
+          "emotion": "love",
+          "template": null,
+          "asset": "expression-assets/love.png",
+          "gif": "barrage/gif/09_love.gif"
+        },
+        {
+          "slug": "10_agree",
+          "caption": "好好好好",
+          "emotion": "agree",
+          "template": null,
+          "asset": "expression-assets/agree.png",
+          "gif": "barrage/gif/10_agree.gif"
+        },
+        {
+          "slug": "11_received",
+          "caption": "收到收到",
+          "emotion": "received",
+          "template": null,
+          "asset": "expression-assets/received.png",
+          "gif": "barrage/gif/11_received.gif"
+        },
+        {
+          "slug": "12_neutral",
+          "caption": "在呢在呢",
+          "emotion": "neutral",
+          "template": null,
+          "asset": "expression-assets/neutral.png",
+          "gif": "barrage/gif/12_neutral.gif"
+        }
+      ]
+    },
+    "roar": {
+      "pipeline_id": "roar_v1",
+      "revision": 4,
+      "font": {
+        "file_name": "KNBobohei-Bold.ttf",
+        "sha256": "4d641bd7885bed7e32eb823723c93259d9678923c4606803fa96d080af465825",
+        "license": "SIL Open Font License 1.1",
+        "source": "https://github.com/maoken-fonts/KNBobohei"
+      },
+      "count": 12,
+      "size": [
+        240,
+        240
+      ],
+      "loop_ms": 1920,
+      "items": [
+        {
+          "slug": "01_ref_laugh",
+          "caption": "哈哈哈哈",
+          "emotion": "laugh",
+          "template": "ref_laugh",
+          "asset": "expression-assets/laugh.png",
+          "gif": "roar/gif/01_ref_laugh.gif"
+        },
+        {
+          "slug": "02_ref_chubby",
+          "caption": "胖子胖嘟嘟",
+          "emotion": "pout",
+          "template": "ref_chubby",
+          "asset": "expression-assets/chubby.png",
+          "gif": "roar/gif/02_ref_chubby.gif"
+        },
+        {
+          "slug": "03_ref_sleep",
+          "caption": "晚安",
+          "emotion": "sleepy",
+          "template": "ref_sleep",
+          "asset": "expression-assets/sleepy.png",
+          "gif": "roar/gif/03_ref_sleep.gif"
+        },
+        {
+          "slug": "04_ref_charge",
+          "caption": "冲啊",
+          "emotion": "agree",
+          "template": "ref_charge",
+          "asset": "expression-assets/agree.png",
+          "gif": "roar/gif/04_ref_charge.gif"
+        },
+        {
+          "slug": "05_ref_not_happy",
+          "caption": "不嘻嘻",
+          "emotion": "pout",
+          "template": "ref_not_happy",
+          "asset": "expression-assets/not_happy.png",
+          "gif": "roar/gif/05_ref_not_happy.gif"
+        },
+        {
+          "slug": "06_ref_praise",
+          "caption": "夸我！",
+          "emotion": "love",
+          "template": "ref_praise",
+          "asset": "expression-assets/proud.png",
+          "gif": "roar/gif/06_ref_praise.gif"
+        },
+        {
+          "slug": "07_ref_reasonable",
+          "caption": "这合理吗？",
+          "emotion": "question",
+          "template": "ref_reasonable",
+          "asset": "expression-assets/question.png",
+          "gif": "roar/gif/07_ref_reasonable.gif"
+        },
+        {
+          "slug": "08_ref_hmph",
+          "caption": "哼！",
+          "emotion": "angry",
+          "template": "ref_hmph",
+          "asset": "expression-assets/angry.png",
+          "gif": "roar/gif/08_ref_hmph.gif"
+        },
+        {
+          "slug": "09_ref_happy",
+          "caption": "开心～",
+          "emotion": "laugh",
+          "template": "ref_happy",
+          "asset": "expression-assets/love.png",
+          "gif": "roar/gif/09_ref_happy.gif"
+        },
+        {
+          "slug": "10_ref_skeptical",
+          "caption": "你最好是",
+          "emotion": "question",
+          "template": "ref_skeptical",
+          "asset": "expression-assets/skeptical.png",
+          "gif": "roar/gif/10_ref_skeptical.gif"
+        },
+        {
+          "slug": "11_ref_cry",
+          "caption": "呜呜呜呜…",
+          "emotion": "cry",
+          "template": "ref_cry",
+          "asset": "expression-assets/cry.png",
+          "gif": "roar/gif/11_ref_cry.gif"
+        },
+        {
+          "slug": "12_ref_thanks",
+          "caption": "谢谢～",
+          "emotion": "received",
+          "template": "ref_thanks",
+          "asset": "expression-assets/love.png",
+          "gif": "roar/gif/12_ref_thanks.gif"
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/agree.png",
+      "sha256": "8a475ba7b941b42b7cd5ad01f10d801664da190a490c6c04de1d7eb4e2eea722",
+      "bytes": 392026
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/angry.png",
+      "sha256": "5be805292fbaed43b0d56b4c1cc101bcc632075034142edfbf62ff5bffb34518",
+      "bytes": 396253
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/chubby.png",
+      "sha256": "bca20f4388329986eb6801561a21b4ffa24f170b8cd960b8826d01a4d219d2b3",
+      "bytes": 371573
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/cry.png",
+      "sha256": "1d41cbcd3b30df9ca7235dc35e7ab186abf0e6f918f5b780e4b2f6bfc22ef157",
+      "bytes": 402028
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/hungry.png",
+      "sha256": "241efa8f94df0cd18c462613c0a5c890786f97318627714f9e2d12af4319173c",
+      "bytes": 362938
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/kiss.png",
+      "sha256": "6326694a68f46dd1bd5b54d167e8871b1c28e97e6544729632c93ffae19d7fde",
+      "bytes": 364749
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/laugh.png",
+      "sha256": "1db71fd95c3888c4a224ae6f2b2fa9dc9860e013520a7e588e460b0e792ee0bb",
+      "bytes": 389107
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/love.png",
+      "sha256": "6516bd40a6ad1177456e341e9630983af6c58f3f74fe8482b702e00611f5ce80",
+      "bytes": 380384
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/neutral.png",
+      "sha256": "1ff59e6d75f07906159e013b52a8ed912c728b0554a69185b867720057c0be7f",
+      "bytes": 373727
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/not_happy.png",
+      "sha256": "9f7d69a6be7e5e0763ba2502dead604907c903512e278a67b7b01574e2922604",
+      "bytes": 368190
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/pout.png",
+      "sha256": "b5c40bd7bb75805705818495121f470568747cd297b45ac1951a8f1f9a89de0f",
+      "bytes": 367880
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/proud.png",
+      "sha256": "5c32bdac4cd2f6bec552aba949293665a89a77f33aec17abff4c35233768461a",
+      "bytes": 383805
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/question.png",
+      "sha256": "853b99b5ad4fa0d3d17d42f33b219cddcd55fc859a1c36e08d78f2fe14a0e624",
+      "bytes": 384445
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/received.png",
+      "sha256": "4209292df86e1b629a5696efc8b63e9b0202ee7ca96bada3ad247c77c7567145",
+      "bytes": 382589
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/skeptical.png",
+      "sha256": "af90cc540376857a42407259afeb8a80b50ca33b366d09e34671fd732af5e558",
+      "bytes": 375293
+    },
+    {
+      "path": "examples/photo-sticker-sets/expression-assets/sleepy.png",
+      "sha256": "8058d1d82c8084c394e929a12581aaeba8d957809eb196de6e0f33b7a0a0c75e",
+      "bytes": 367668
+    },
+    {
+      "path": "examples/photo-sticker-sets/generated-sheets/emotions-01.png",
+      "sha256": "533daafac781cef339c85c40831126b2d96151ae56e484507a1aac8f48f3861e",
+      "bytes": 1605419
+    },
+    {
+      "path": "examples/photo-sticker-sets/generated-sheets/emotions-02.png",
+      "sha256": "42c46331bb70c4b6a607ca88830bc760b8a2cdd3b02a85a2e07aee7f146248aa",
+      "bytes": 1498881
+    },
+    {
+      "path": "examples/photo-sticker-sets/generated-sheets/emotions-03.png",
+      "sha256": "bed4ed194bade7ec6a02239329ca5358f839154e7c5a1283af4f395e28bf2f0c",
+      "bytes": 1562134
+    },
+    {
+      "path": "examples/photo-sticker-sets/generated-sheets/emotions-04.png",
+      "sha256": "81e284675cb28d1b7403a5dcb7bb74780b712ee31ce2308a1c9b64525b03464e",
+      "bytes": 1535336
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/01_laugh.gif",
+      "sha256": "c68e51632700f8dee28f362a809c76b4b76652c7b1bf7b84e381369426cca8ed",
+      "bytes": 322684
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/02_question.gif",
+      "sha256": "871060b11a77ca5fee82acefe4421522dac3fc4d9288dba0fa6a8b960c079f01",
+      "bytes": 244977
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/03_angry.gif",
+      "sha256": "a20fd3dac8cd7b987a0cde47e28b30bbb4648aa27032f76643b0c0f13f17dd8d",
+      "bytes": 272107
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/04_cry.gif",
+      "sha256": "ee175c728d527717d71a2b006012fb315cb0bee26d61266427c6ad7fed9c35f5",
+      "bytes": 317522
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/05_sleepy.gif",
+      "sha256": "2da4ea1165a32dcd75f49a13f14e99affc4f3202a9c00cea3a107b36992ab56c",
+      "bytes": 298242
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/06_hungry.gif",
+      "sha256": "09fab96695e2d417e3e817850a7c31e3c7f6776f57d0593f4a8ebc3a6d1c6463",
+      "bytes": 358264
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/07_pout.gif",
+      "sha256": "f010de8980335fa192f17479e2668bf186f47f8b293b4774beb232406157a09a",
+      "bytes": 333264
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/08_kiss.gif",
+      "sha256": "d69eaf9ea3d3a715b4e61fcf3f8c0bda394ff75e8499c40e1e7ac289e00c1e69",
+      "bytes": 303097
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/09_love.gif",
+      "sha256": "182b59236bba6dab7f3739933374b12f4ae5bb64b61915a08c059754700e8c34",
+      "bytes": 377643
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/10_agree.gif",
+      "sha256": "7438564254faa40619be69254b2844ed4206d94642cd310f5660daa272f3987b",
+      "bytes": 333790
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/11_received.gif",
+      "sha256": "520c12548639cd1f5da8b6ee225e80c2fe9fa80e53ed0883328e79969d4e692e",
+      "bytes": 353522
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/gif/12_neutral.gif",
+      "sha256": "c6587343da137b69e1551156e64c11a354476ab871f567329975b80f47ab9513",
+      "bytes": 328690
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/01_laugh.png",
+      "sha256": "fb548660796fd9e1afe3d73759b8e15300b149f2b1fe5302416a07cbe407ff8b",
+      "bytes": 37337
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/02_question.png",
+      "sha256": "72df7f8138f2eb8ebc6e4e887cf93bd19e9135bb02953d0e29c3c36d0173bfe7",
+      "bytes": 36182
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/03_angry.png",
+      "sha256": "aaa82fc26427a9bf92c918806d62c28137f37f52258a52bd63dbc5176b487b4a",
+      "bytes": 36599
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/04_cry.png",
+      "sha256": "ad1d365ce375e614080628f117ef8cf44e08c012292558f55da1229521dc99a4",
+      "bytes": 39313
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/05_sleepy.png",
+      "sha256": "cf381c8054d05e03d553959afae383664848590a5100c4f159916dfb91845cd1",
+      "bytes": 34735
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/06_hungry.png",
+      "sha256": "061445944e0cfac4714929601d9aee7f7b089ccf139b157d013c429f89736442",
+      "bytes": 40861
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/07_pout.png",
+      "sha256": "4367a702bfcaf1896ceca4c3eac25d3934f805f1ae3e4d1d5b1f862679614862",
+      "bytes": 42841
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/08_kiss.png",
+      "sha256": "681c63e05a1c6ea47769145a88506937c5f8f2777a03914378eeeecacbc43b35",
+      "bytes": 37258
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/09_love.png",
+      "sha256": "d610954151fb96f0417997366abc2118989a88154aa0c0974805e982100f719b",
+      "bytes": 50741
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/10_agree.png",
+      "sha256": "9ea7ed22bf888d1df1d4d1311308b7f859859284376175cefb9f585d490cff14",
+      "bytes": 40329
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/11_received.png",
+      "sha256": "158610cfa27cd19641b013f36c0c4226c9097bbe7aad18d66bb1902250356fe3",
+      "bytes": 44562
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/png/12_neutral.png",
+      "sha256": "10b3ff25f43e12bc864aeba505f2f19b1aaffa4d2cd0893882a762fe3e95dda7",
+      "bytes": 40488
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/01_laugh.webp",
+      "sha256": "cdaa24d38caf645290f95e301eca7f298e8785df29cb54e8ddd3fe1cbc1aae96",
+      "bytes": 567664
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/02_question.webp",
+      "sha256": "d72266e12143c6b9a2729c633f349c54977d1eeb1cbeb5dc3059e9b7a1b49c92",
+      "bytes": 573640
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/03_angry.webp",
+      "sha256": "daf13ba8dfbde51595802000d4a5dfc9b1b28b4ee7dca3099f5017f1ff95d5cc",
+      "bytes": 558472
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/04_cry.webp",
+      "sha256": "c0982700d90c7c9713524b77bec945e09ce93865ef88312188acea05aeedf59c",
+      "bytes": 584938
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/05_sleepy.webp",
+      "sha256": "90f084c017fe73427a81586c64db9370b94b26465988d26bf92027fceeed98ac",
+      "bytes": 558804
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/06_hungry.webp",
+      "sha256": "0b2b4d7fc7317463c37980ba5ee2d2e22edae32b07e38deedf27c8c81f79b09e",
+      "bytes": 556344
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/07_pout.webp",
+      "sha256": "32622565e7e85d1e7d128226025bde2c58968ae6fe7d0b90e980a751160bf18b",
+      "bytes": 570574
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/08_kiss.webp",
+      "sha256": "c0161a8d61687f5ee2d91f1509ec8af5c166242a2f020dc06d536bc2e4f4d285",
+      "bytes": 564874
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/09_love.webp",
+      "sha256": "48bfb7ee549e875b1d7b41db316585d3a58cbb0db9ada058f33e6c54401560f9",
+      "bytes": 698378
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/10_agree.webp",
+      "sha256": "1b91ad692861116581baf9dd01d6b48b71fdf89fabc81a11b7a7b78c3a5fd417",
+      "bytes": 580470
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/11_received.webp",
+      "sha256": "5cee6783c84f49640385d39e2f7d2613b3174d424f410085bb8db74092681fe7",
+      "bytes": 601246
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/webp/12_neutral.webp",
+      "sha256": "afe3638f1b8cd937dd4634443567f8b91b302270425d36f1701543746de5aa04",
+      "bytes": 575508
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/preview.html",
+      "sha256": "0959fd14063f6b3ff2a7887c3f66b6057ecbcb61aa9fea6ef69230c2e5e72b5b",
+      "bytes": 2826
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/contact-sheet.jpg",
+      "sha256": "a6c1ae79a393b12105223f230c464c282fd55189a21edbd1aa3fdf2f1adb902f",
+      "bytes": 378487
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/stickers.zip",
+      "sha256": "31596ed7b0d632401461f27087e77252cb0fdb8d6d4e6c9a6669f949fa6dd8a9",
+      "bytes": 11049313
+    },
+    {
+      "path": "examples/photo-sticker-sets/barrage/overview.gif",
+      "sha256": "d9b59d13be30f9a7f6e876c9d2b4cef6f01fbb04232be8010af1bd6ecf8f6413",
+      "bytes": 4229936
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/01_ref_laugh.gif",
+      "sha256": "a86af3ec4eb80df6eac1f2c6a02c708e28d351d4d0c09a5c4e445773b44b8cc7",
+      "bytes": 139086
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/02_ref_chubby.gif",
+      "sha256": "32aea3da1e9eeb03464fac1018456a1cbe98e786c3a094c1212368b2288a0f20",
+      "bytes": 144939
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/03_ref_sleep.gif",
+      "sha256": "d8b5bcaeb7bcc80da1deba20a243a82357d7dba8fcf8c9dd1390676e767a203f",
+      "bytes": 103691
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/04_ref_charge.gif",
+      "sha256": "ae3f19245f90b2138b1ee16f9805888fc404d8cc93137850f7c6edf9119d011c",
+      "bytes": 131621
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/05_ref_not_happy.gif",
+      "sha256": "b0f0608f40b26e06d77be274366dc4f32d198c7cbf56c662943ae090d3e83683",
+      "bytes": 121442
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/06_ref_praise.gif",
+      "sha256": "8236e5c84bd5ad88da38b3d87a1334c177ea924a397cf51945a6a7faa93e95ce",
+      "bytes": 109069
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/07_ref_reasonable.gif",
+      "sha256": "8bbcab8d81a7ff29d74266f28511900511c65b9071238579fb2d56d3382c2480",
+      "bytes": 107178
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/08_ref_hmph.gif",
+      "sha256": "f0f9f1cfdbac9b634398297dc344b40c464b58a4dc26ced9a6b13568674680ca",
+      "bytes": 103568
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/09_ref_happy.gif",
+      "sha256": "7b6e58f2a16583dc3f973208f864b22abfd626c680d42b975558d542d8a86725",
+      "bytes": 124566
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/10_ref_skeptical.gif",
+      "sha256": "30a7f6e003d581f0f68da5e6a689760c773ddb35e44d0f750bf952f2ee4ba729",
+      "bytes": 123483
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/11_ref_cry.gif",
+      "sha256": "fc477c25988170ada9d03ef455cf59a275967fef9725edb9f15df0548958f966",
+      "bytes": 116051
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/gif/12_ref_thanks.gif",
+      "sha256": "a149863f5b284e08d4ffc86ee4f04c257663cb4fa4444c283a94029419b27d9d",
+      "bytes": 130600
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/01_ref_laugh.png",
+      "sha256": "21a0b95ad6dd33afdeb48ecddb510a444ec880b7ca1d70ce1c33dd1f3b93282e",
+      "bytes": 48195
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/02_ref_chubby.png",
+      "sha256": "60b0b86c38dea91ca39f11764e226d5cf0cc52f64335f377ddb22739e94c3cc6",
+      "bytes": 50441
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/03_ref_sleep.png",
+      "sha256": "fc10a4a508e37fee33f156d9bc847d20566288a30db0651f139c9668de1d65f7",
+      "bytes": 38754
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/04_ref_charge.png",
+      "sha256": "0cb6ac3f28c6bdf0f6562d99ac1115a0b8a4ad712aba49a5a0534938bdc41dbd",
+      "bytes": 45886
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/05_ref_not_happy.png",
+      "sha256": "dafaf0749377c48bd0d4114bd700afc84eddc6b71a4f7432335ca5dbdbdb3051",
+      "bytes": 44949
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/06_ref_praise.png",
+      "sha256": "fb9fdf2585b88412de57315a6edd886ffb8aa486661e8899fd6e884b2947d73a",
+      "bytes": 42374
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/07_ref_reasonable.png",
+      "sha256": "e17237c04aa2c1ca46d8bae7552cfaa6fe9c0f281eae251b415daebbe26ecb95",
+      "bytes": 43583
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/08_ref_hmph.png",
+      "sha256": "fe81a33cac1ad5c36e69fd79e32d1f45335d5e15a01dec50d52b85d6abeb6486",
+      "bytes": 40341
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/09_ref_happy.png",
+      "sha256": "3c6f9fbd892f73ffe39ab059ccb0d7fe0a90941023a46c5b15a072425b1cad6a",
+      "bytes": 42531
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/10_ref_skeptical.png",
+      "sha256": "e18bd466af029da02d576f9ec56f75a80b85830c0f4818be6531d0b213aee10c",
+      "bytes": 47343
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/11_ref_cry.png",
+      "sha256": "24b93e77e431c02c2ab64113f3a5f5d72234758d85913fe6222a11d9118bd223",
+      "bytes": 40349
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/png/12_ref_thanks.png",
+      "sha256": "ab2093ebf83c00aeaf070f8b6e837ca40e78e9b45ba3f8016ea1d48301a78204",
+      "bytes": 45806
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/01_ref_laugh.webp",
+      "sha256": "707b740627ef884d916d6d3339f9ac21525589461f4a76b1b008959127e66a62",
+      "bytes": 337968
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/02_ref_chubby.webp",
+      "sha256": "c1a29e441ae5121812036569131a236f2434304b6609e23f4986c437d6fc0f88",
+      "bytes": 376966
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/03_ref_sleep.webp",
+      "sha256": "11e2e352ea44de60ff82038330dcba20505be589fba507d94ace91afa9d8ffdd",
+      "bytes": 239866
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/04_ref_charge.webp",
+      "sha256": "f4e837291ea263794a4941f206a95b56cffbe6ffab8b0d2d539a2b50a88fe2bb",
+      "bytes": 328500
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/05_ref_not_happy.webp",
+      "sha256": "4bb3294738b9e6417ece6def1a308a1011a8b4bfda3f77e133e4dd18b74563d0",
+      "bytes": 330062
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/06_ref_praise.webp",
+      "sha256": "a68253f3a7c65fa6c8bcc206981b709e5ab3cc76b3bc3eeba55ad91f75b7fc19",
+      "bytes": 227368
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/07_ref_reasonable.webp",
+      "sha256": "c6cbf8c9022b01bde12b1bc742356993efff8e838704ed143868223bd9856911",
+      "bytes": 319868
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/08_ref_hmph.webp",
+      "sha256": "1c715ac5a1967fcc21ee04d1212e624e1f71221e31fba746008b25595735c9bc",
+      "bytes": 281332
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/09_ref_happy.webp",
+      "sha256": "cf32255d996e3f8dfa4b97a12ae83b56c35516051627fd6de9d91e699521faba",
+      "bytes": 317198
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/10_ref_skeptical.webp",
+      "sha256": "5c6186767ef3b52c51ea3fce4db894eaf9f73ca52e37059f545b0f448c93c9c5",
+      "bytes": 372458
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/11_ref_cry.webp",
+      "sha256": "8741b714da9aaf9d1baaece91303f120fa0cf9911bbbf3e32ca01470daa8bb76",
+      "bytes": 205012
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/webp/12_ref_thanks.webp",
+      "sha256": "0c8310c829366a2e8e177b574073e88ec2bb652b6f96d4cc6feb2b40088aa192",
+      "bytes": 341960
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/preview.html",
+      "sha256": "565045f019c66b0dc90f3b9e59160f3649df134091c1ab312aa4d4ef97445551",
+      "bytes": 2919
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/contact-sheet.jpg",
+      "sha256": "7581856c87e95b17a9f081c44ec25092a893e56a071e3a6589b00e00bf1c89b3",
+      "bytes": 189067
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/stickers.zip",
+      "sha256": "851f011112abdf7b52e4363d9c4ee90b338f0424cbb74e5c8a9a5aba03ce7c92",
+      "bytes": 5196455
+    },
+    {
+      "path": "examples/photo-sticker-sets/roar/overview.gif",
+      "sha256": "dbd7fbced352013ace7ed7bd28426b7dc6a12c61a5157dba2383640e5ce99569",
+      "bytes": 1455431
+    },
+    {
+      "path": "examples/photo-sticker-sets/both-sets.zip",
+      "sha256": "a3fec0c4fb8d4698c838450c8b56cda915898b66ce77ee21ebde5f563729b3fb",
+      "bytes": 16246963
+    }
+  ],
+  "visual_review": "Static/decoded-frame checks performed; realtime playback and likeness reviewed separately."
+}
