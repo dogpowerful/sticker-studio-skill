@@ -1,5 +1,5 @@
 {
-  "description": "User-authorized generated assets and final outputs only; no original photos or style-reference screenshots.",
+  "description": "Authorized portrait, generated assets and final outputs. Style-reference screenshots are excluded.",
   "sets": {
     "barrage": {
       "pipeline_id": "barrage_v1",
@@ -735,6 +735,11 @@
       "path": "examples/photo-sticker-sets/both-sets.zip",
       "sha256": "a3fec0c4fb8d4698c838450c8b56cda915898b66ce77ee21ebde5f563729b3fb",
       "bytes": 16246963
+    },
+    {
+      "path": "examples/photo-sticker-sets/reference.png",
+      "sha256": "9d21755b68beeea67f88b2f43e54aa9ad777683ac4ea0cc398e583a4a7e31bea",
+      "bytes": 243750
     }
   ],
   "visual_review": "Static/decoded-frame checks performed; realtime playback and likeness reviewed separately."

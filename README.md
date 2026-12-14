@@ -58,7 +58,7 @@ python <skill>/scripts/barrage_v1.py build --job <project>/experiments/barrage-0
 
 配置与运行命令见 [照片大头指南](references/photo-head.md)，工程设计与范围见 [设计记录](docs/photo-head-design.md)。原有16张微信专辑仍使用 `sticker_pipeline.py`，参数与校验不变。以下历史展示及16张安装／用法示例适用于卡通专辑。
 
-已用同一成年真人照片完成弹幕风和咆哮风各12张制作，按用户请求固定当前基线；原始照片及实验记录保存在私有目录。宝宝／猫／狗尚未完成照片效果验收，不由真人样品推断跨主体相似度或AI路线最优。早期合成工程测试可用以下命令复现：
+已用同一成年真人照片完成弹幕风和咆哮风各12张制作，按用户请求固定当前基线；本例原照已获授权公开，实验记录保留在本地。宝宝／猫／狗尚未完成照片效果验收，不由真人样品推断跨主体相似度或AI路线最优。早期合成工程测试可用以下命令复现：
 
 ```text
 python -m unittest discover -s scripts -p "test_*.py" -v
@@ -69,14 +69,15 @@ python scripts/demo_photo_head.py --out build/photo-head-demo-v1 --font <具备O
 
 ## 生成效果
 
-### 照片弹幕风与咆哮风
+### 原始参考图与最终动图对比
 
-以下四张是本项目实际生成的透明动态表情，基于用户提供照片进行AI表情改编，再独立排字和合成动画。仅展示生成成品，未上传原始照片、参考截图或对比图。
+同一张正面照生成了两套各 12 张的透明动图。下表选用同一个大笑头像和同一句“哈哈哈哈”，方便直接比较两种排版。
 
-| 弹幕风：滚动文字 | 咆哮风：逐字大小与错落构图 |
-|---|---|
-| ![弹幕风·哈哈哈哈](docs/media/photo-stickers/barrage-laugh.gif) | ![咆哮风·哼！](docs/media/photo-stickers/roar-hmph.gif) |
-| ![弹幕风·疑问](docs/media/photo-stickers/barrage-question.gif) | ![咆哮风·哭泣](docs/media/photo-stickers/roar-cry.gif) |
+| 原始参考照片 | 弹幕风 · 哈哈哈哈 | 咆哮风 · 哈哈哈哈 |
+|:---:|:---:|:---:|
+| <img src="examples/photo-sticker-sets/reference.png" width="220" alt="原始正面照"> | <img src="examples/photo-sticker-sets/barrage/gif/01_laugh.gif" width="220" alt="弹幕风大笑动图"> | <img src="examples/photo-sticker-sets/roar/gif/01_ref_laugh.gif" width="220" alt="咆哮风大笑动图"> |
+
+原照中人物平视镜头、嘴唇闭合。生成的[大笑头像](examples/photo-sticker-sets/expression-assets/laugh.png)去掉了背景和肩颈，换成张嘴大笑的表情。弹幕风把重复的“哈”字铺在头像后方滚动，咆哮风用大小错落的粗黑字围绕头像，突出笑声的节奏。
 
 “谢谢～”使用自然微笑致谢：
 
@@ -96,7 +97,7 @@ python scripts/demo_photo_head.py --out build/photo-head-demo-v1 --font <具备O
 | 生成素材 | [16张情绪头像](examples/photo-sticker-sets/expression-assets/) · [4张AI情绪网格](examples/photo-sticker-sets/generated-sheets/) |
 | 逐张展示与文件说明 | [完整效果目录](examples/photo-sticker-sets/README.md) |
 
-目录另含PNG、动态WebP和本地深浅底HTML预览。GitHub源码页不执行HTML，下载ZIP后可打开其中的preview.html。仅公开此次授权的生成素材与成品，原始照片、参考截图、对比图、私有任务和生成日志仍保留在私有目录。
+目录另含PNG、动态WebP和本地深浅底HTML预览。GitHub源码页不执行HTML，下载ZIP后可打开其中的preview.html。下载包只含成品和预览，原照可从[示例目录](examples/photo-sticker-sets/reference.png)单独查看。
 
 ### 卡通角色专辑
 
@@ -206,7 +207,7 @@ python -m pip install Pillow
 
 角色参考和自动对齐不能保证外观绝对一致或完全没有晃动，文字、手脚、道具和循环接缝仍需视觉复核。本页三花猫示例已通过技术校验和 144 帧静态检查，实时播放验收尚未完成，未提交平台审核。
 
-真人照片转卡通模式复用同一套 GIF 合成流程，人物相似度需要在卡通预览和最终表情中核对。上方照片大头样例使用保真头像与独立文字动画，不属于真人转卡通模式；真人转卡通尚无公开实测样例。原始人物照片不会加入素材 ZIP 或公开示例。
+真人照片转卡通模式复用同一套 GIF 合成流程，人物相似度需要在卡通预览和最终表情中核对。上方照片大头样例使用保真头像与独立文字动画，不属于真人转卡通模式；真人转卡通尚无公开实测样例。真人转卡通模式默认不将原照加入素材 ZIP 或公开示例。
 
 当前打包器使用 240px 九帧透明 GIF、120px 缩略图、240px 封面、50px 图标及 750×400 横幅配置。技术校验通过不代表平台审核通过。
 
@@ -221,6 +222,6 @@ python -m unittest discover -s scripts -p "test_*.py" -v
 
 基线检查用于发现固定实现与模板的意外漂移，字体文件和任务素材另记实际哈希。自动校验不能替代相似度、文字、毛发边缘及实际播放检查；播放未验收时保持pending。
 
-`build/`、`experiments/`、`result/`、`input/`、`private/`和环境密钥文件默认忽略。公开示例只使用用户已授权上传的生成成品，不上传原照片、参考截图或对比图。
+`build/`、`experiments/`、`result/`、`input/`、`private/`和环境密钥文件默认忽略。照片默认保留在本地。本例经授权公开一张真人原照，未公开商品截图或生成日志。
 
 当前仓库是Codex Skill和本地处理工具，尚未实现SaaS网站、支付或Cloudflare服务。未来API版本需独立验证，不能直接沿用内置生图工具的效果和费用结论。

@@ -1,6 +1,14 @@
 # 真人照片动态表情：生成素材与完整成品
 
-此目录只包含用户授权公开的AI生成头像、AI情绪网格与生成成品，不含原始照片、参考截图、对比图、私有任务文件、生成日志或字体文件。
+## 原始参考图与最终动图对比
+
+同一张正面照生成了两套各 12 张的透明动图。下表选用同一个大笑头像和同一句“哈哈哈哈”，方便直接比较两种排版。
+
+| 原始参考照片 | 弹幕风 · 哈哈哈哈 | 咆哮风 · 哈哈哈哈 |
+|:---:|:---:|:---:|
+| <img src="reference.png" width="220" alt="原始正面照"> | <img src="barrage/gif/01_laugh.gif" width="220" alt="弹幕风大笑动图"> | <img src="roar/gif/01_ref_laugh.gif" width="220" alt="咆哮风大笑动图"> |
+
+原照中人物平视镜头、嘴唇闭合。生成的[大笑头像](expression-assets/laugh.png)去掉了背景和肩颈，换成张嘴大笑的表情。弹幕风把重复的“哈”字铺在头像后方滚动，咆哮风用大小错落的粗黑字围绕头像，突出笑声的节奏。
 
 两套各12张，共24张透明GIF，240×240、1.92秒循环。咆哮风使用 revision 4 微笑致谢版。
 
@@ -58,6 +66,6 @@
 | 呜呜呜呜… | ![呜呜呜呜…](roar/gif/11_ref_cry.gif) | [cry](expression-assets/cry.png) |
 | 谢谢～ | ![谢谢～](roar/gif/12_ref_thanks.gif) | [love](expression-assets/love.png) |
 
-下载ZIP后打开其中的preview.html可检查深浅背景动画；GitHub源码页不执行HTML预览。manifest.json仅记录公开成品路径、语义、版本和校验值，不包含原照路径或私有日志。
+下载ZIP后打开其中的preview.html可检查深浅背景动画；GitHub源码页不执行HTML预览。manifest.json 记录公开原照、素材与成品的路径和校验值。原照单独存放，未打入 ZIP。
 
 字体为显式配置的候选字体，不声称识别了参考截图原字体；新主体及API版本需要独立验证。
